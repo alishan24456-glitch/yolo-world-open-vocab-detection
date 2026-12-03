@@ -17,9 +17,12 @@ env/
 # Model weights (downloaded automatically on first run -- keep out of git)
 *.pt
 *.onnx
+weights/
 
 # Generated outputs
 *_output.mp4
+*_events.log
+*_summary.txt
 outputs/
 
 # Editors / OS
